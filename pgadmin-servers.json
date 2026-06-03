@@ -1,0 +1,15 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "CalTrack Local",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "caltrack",
+      "Username": "caltrack",
+      "Password": "caltrack",
+      "SSLMode": "prefer",
+      "SavePassword": true
+    }
+  }
+}
